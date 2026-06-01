@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos | Agrupación de Jóvenes Críticos del Ateneo</title>
+  <meta name="description" content="Próximos eventos y encuentros pasados de la Agrupación de Jóvenes Críticos del Ateneo.">
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor nav">
+      <a href="index.html" class="nav-logo" aria-label="Inicio">
+        <img class="logo-svg" src="img/logo-negro.png" alt="Logo Agrupación de Jóvenes Críticos del Ateneo">
+        <span class="nav-nombre">Jóvenes Críticos<br>del Ateneo</span>
+      </a>
+      <button class="nav-boton-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <ul class="nav-enlaces">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="articulos.html">Artículos</a></li>
+        <li><a href="eventos.html" class="activo">Eventos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <h1 class="titulo-seccion">Eventos</h1>
+      <p class="subtitulo-seccion">Tertulias, debates y encuentros de la agrupación. Consulta lo que viene y lo que ya hemos vivido.</p>
+
+      <!-- ===== PRÓXIMOS ===== -->
+      <div class="bloque-eventos">
+        <h2 style="font-size:1.6rem;margin-bottom:18px;">Próximos eventos</h2>
+
+        <div class="evento">
+          <div class="evento-fecha"><span class="evento-dia">14</span><span class="evento-mes">Jun</span></div>
+          <div class="evento-cuerpo">
+            <h3>Tertulia: el valor de la duda</h3>
+            <p class="evento-info">19:00 h · Sala de actos del Ateneo</p>
+            <p class="evento-desc">Conversación abierta sobre el papel de la duda en el pensamiento crítico. Entrada libre hasta completar aforo.</p>
+          </div>
+        </div>
+
+        <div class="evento">
+          <div class="evento-fecha"><span class="evento-dia">28</span><span class="evento-mes">Jun</span></div>
+          <div class="evento-cuerpo">
+            <h3>Club de lectura: clásicos del pensamiento político</h3>
+            <p class="evento-info">18:30 h · Biblioteca del Ateneo</p>
+            <p class="evento-desc">Primera sesión del nuevo ciclo. Trae tu ejemplar; al final repartiremos la lectura del próximo encuentro.</p>
+          </div>
+        </div>
+
+        <div class="evento">
+          <div class="evento-fecha"><span class="evento-dia">10</span><span class="evento-mes">Jul</span></div>
+          <div class="evento-cuerpo">
+            <h3>Mesa redonda: juventud y vida pública</h3>
+            <p class="evento-info">19:30 h · Sala de actos del Ateneo</p>
+            <p class="evento-desc">Debate con invitados sobre las nuevas formas de participación de las generaciones jóvenes.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== PASADOS ===== -->
+      <div class="bloque-eventos">
+        <h2 style="font-size:1.6rem;margin-bottom:18px;">Eventos pasados</h2>
+
+        <div class="evento pasado">
+          <div class="evento-fecha"><span class="evento-dia">17</span><span class="evento-mes">May</span></div>
+          <div class="evento-cuerpo">
+            <h3>Tertulia: pensar a contracorriente</h3>
+            <p class="evento-info">19:00 h · Sala de actos del Ateneo</p>
+            <p class="evento-desc">Una sesión con gran afluencia sobre disidencia razonada y pensamiento libre.</p>
+          </div>
+        </div>
+
+        <div class="evento pasado">
+          <div class="evento-fecha"><span class="evento-dia">3</span><span class="evento-mes">May</span></div>
+          <div class="evento-cuerpo">
+            <h3>Taller: cómo argumentar mejor</h3>
+            <p class="evento-info">18:00 h · Aula 2 del Ateneo</p>
+            <p class="evento-desc">Taller práctico de construcción y crítica de argumentos para el debate público.</p>
+          </div>
+        </div>
+
+        <div class="evento pasado">
+          <div class="evento-fecha"><span class="evento-dia">19</span><span class="evento-mes">Abr</span></div>
+          <div class="evento-cuerpo">
+            <h3>Encuentro inaugural de la agrupación</h3>
+            <p class="evento-info">19:00 h · Sala de actos del Ateneo</p>
+            <p class="evento-desc">Presentación pública de la Agrupación de Jóvenes Críticos y sus líneas de trabajo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== REDES SOCIALES ===== -->
+  <section class="seccion fondo-negro">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Síguenos</h2>
+      <p class="subtitulo-seccion">Anunciamos cada evento y publicamos novedades en nuestras redes. No te pierdas nada.</p>
+      <div class="redes">
+        <a class="red" href="https://instagram.com/jovenescriticos" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          Instagram
+        </a>
+        <a class="red" href="https://x.com/jovenescriticos" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21.5l-7.5 8.57L22.5 22h-6.9l-5.4-7.06L3.9 22H.64l8.02-9.17L1.5 2h7.06l4.88 6.45L18.244 2Zm-1.21 18h1.81L7.04 3.9H5.1L17.034 20Z"/></svg>
+          X (Twitter)
+        </a>
+        <a class="red" href="mailto:contacto@jovenescriticos.org">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          Correo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div class="pie-logo">
+          <img src="img/logo-blanco.png" alt="">
+          <span class="nombre">Agrupación de Jóvenes Críticos del Ateneo</span>
+        </div>
+        <ul class="pie-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="articulos.html">Artículos</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="pie-base">
+        &copy; 2026 Agrupación de Jóvenes Críticos del Ateneo. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

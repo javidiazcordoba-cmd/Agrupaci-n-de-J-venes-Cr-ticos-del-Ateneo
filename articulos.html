@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artículos | Agrupación de Jóvenes Críticos del Ateneo</title>
+  <meta name="description" content="Artículos de opinión y análisis de la Agrupación de Jóvenes Críticos del Ateneo.">
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor nav">
+      <a href="index.html" class="nav-logo" aria-label="Inicio">
+        <img class="logo-svg" src="img/logo-negro.png" alt="Logo Agrupación de Jóvenes Críticos del Ateneo">
+        <span class="nav-nombre">Jóvenes Críticos<br>del Ateneo</span>
+      </a>
+      <button class="nav-boton-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <ul class="nav-enlaces">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="articulos.html" class="activo">Artículos</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <h1 class="titulo-seccion">Artículos</h1>
+      <p class="subtitulo-seccion">Opinión, análisis y reflexión crítica. Filtra por categoría para encontrar lo que buscas.</p>
+
+      <!-- ===== Filtros de categoría ===== -->
+      <div class="filtros">
+        <button class="filtro activo" data-filtro="todas">Todas</button>
+        <button class="filtro" data-filtro="Filosofía">Filosofía</button>
+        <button class="filtro" data-filtro="Sociedad">Sociedad</button>
+        <button class="filtro" data-filtro="Cultura">Cultura</button>
+        <button class="filtro" data-filtro="Política">Política</button>
+      </div>
+
+      <!-- ===== Tarjetas ===== -->
+      <div class="rejilla">
+
+        <article class="tarjeta" data-categoria="Filosofía">
+          <a href="articulos/articulo-1.html" class="tarjeta-imagen" aria-hidden="true">
+            <img src="img/logo-blanco.png" alt="">
+          </a>
+          <div class="tarjeta-cuerpo">
+            <p class="tarjeta-categoria">Filosofía</p>
+            <h3 class="tarjeta-titulo">El valor de pensar a contracorriente</h3>
+            <p class="tarjeta-extracto">Por qué la disidencia razonada sigue siendo el motor del pensamiento libre.</p>
+            <div class="tarjeta-meta">
+              <span>12 may 2026</span>
+              <a href="articulos/articulo-1.html" class="tarjeta-leer">Leer</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-categoria="Sociedad">
+          <a href="articulos/articulo-2.html" class="tarjeta-imagen" aria-hidden="true">
+            <img src="img/logo-blanco.png" alt="">
+          </a>
+          <div class="tarjeta-cuerpo">
+            <p class="tarjeta-categoria">Sociedad</p>
+            <h3 class="tarjeta-titulo">Juventud y participación en la vida pública</h3>
+            <p class="tarjeta-extracto">Un análisis sobre cómo las nuevas generaciones reconfiguran el espacio común.</p>
+            <div class="tarjeta-meta">
+              <span>28 abr 2026</span>
+              <a href="articulos/articulo-2.html" class="tarjeta-leer">Leer</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-categoria="Cultura">
+          <a href="articulos/articulo-3.html" class="tarjeta-imagen" aria-hidden="true">
+            <img src="img/logo-blanco.png" alt="">
+          </a>
+          <div class="tarjeta-cuerpo">
+            <p class="tarjeta-categoria">Cultura</p>
+            <h3 class="tarjeta-titulo">Leer juntos: la lectura como acto colectivo</h3>
+            <p class="tarjeta-extracto">Recuperar la tertulia y el club de lectura como herramientas de comunidad.</p>
+            <div class="tarjeta-meta">
+              <span>15 abr 2026</span>
+              <a href="articulos/articulo-3.html" class="tarjeta-leer">Leer</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-categoria="Política">
+          <a href="articulos/articulo-4.html" class="tarjeta-imagen" aria-hidden="true">
+            <img src="img/logo-blanco.png" alt="">
+          </a>
+          <div class="tarjeta-cuerpo">
+            <p class="tarjeta-categoria">Política</p>
+            <h3 class="tarjeta-titulo">Democracia deliberativa: hablar antes de votar</h3>
+            <p class="tarjeta-extracto">El debate informado como condición previa de toda decisión colectiva legítima.</p>
+            <div class="tarjeta-meta">
+              <span>2 abr 2026</span>
+              <a href="articulos/articulo-4.html" class="tarjeta-leer">Leer</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-categoria="Filosofía">
+          <a href="articulos/articulo-5.html" class="tarjeta-imagen" aria-hidden="true">
+            <img src="img/logo-blanco.png" alt="">
+          </a>
+          <div class="tarjeta-cuerpo">
+            <p class="tarjeta-categoria">Filosofía</p>
+            <h3 class="tarjeta-titulo">La pregunta como método</h3>
+            <p class="tarjeta-extracto">De Sócrates a hoy: por qué saber preguntar importa más que tener respuestas.</p>
+            <div class="tarjeta-meta">
+              <span>20 mar 2026</span>
+              <a href="articulos/articulo-5.html" class="tarjeta-leer">Leer</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-categoria="Sociedad">
+          <a href="articulos/articulo-6.html" class="tarjeta-imagen" aria-hidden="true">
+            <img src="img/logo-blanco.png" alt="">
+          </a>
+          <div class="tarjeta-cuerpo">
+            <p class="tarjeta-categoria">Sociedad</p>
+            <h3 class="tarjeta-titulo">Lo común frente a lo privado</h3>
+            <p class="tarjeta-extracto">Recuperar los espacios compartidos en una época de creciente individualismo.</p>
+            <div class="tarjeta-meta">
+              <span>8 mar 2026</span>
+              <a href="articulos/articulo-6.html" class="tarjeta-leer">Leer</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="sin-resultados">No hay artículos en esta categoría todavía.</p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-grid">
+        <div class="pie-logo">
+          <img src="img/logo-blanco.png" alt="">
+          <span class="nombre">Agrupación de Jóvenes Críticos del Ateneo</span>
+        </div>
+        <ul class="pie-nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="articulos.html">Artículos</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="pie-base">
+        &copy; 2026 Agrupación de Jóvenes Críticos del Ateneo. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
